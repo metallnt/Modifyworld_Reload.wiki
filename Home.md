@@ -1,0 +1,5 @@
+Modifyworld_Reload is created from the sources of the [Modifyworld plugin](https://github.com/PEXPlugins/Modifyworld). Corrected the code to work on version 1.16 and removed unnecessary features. And also divided the types of interaction. Now left and right click, these are different permissions. I will add other ways of restrictions. Wiki is also taken from the source of the original plugin, but tweaked to current features.
+
+Modifyworld_Reload is a very powerful world modification plugin. When enabled, it allows you very fine grained control over what players can do in your world, what will affect them, what items and blocks they are allowed to have, and what items or blocks they can use on other blocks and items (don't want them using a stone pickaxe on wood? You can block it with modifyworld_reload!).
+
+For example, a new player joins your server and you didn't notice it because you where AFK. With the right permissions configuration for ModifyWorld, they will be unable to do anything unless you promote or change their group!
