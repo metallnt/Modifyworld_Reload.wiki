@@ -1,0 +1,40 @@
+<table width="100%" role="table">
+<tbody><tr>
+    <th width="35%">Permission node
+    </th>
+<th>Description
+</th>
+</tr>
+<tr>
+    <td><code>modifyworld.login</code></td>
+    <td>**DELETED**</td>
+</tr>
+<tr>
+    <td><code>modifyworld.chat</code></td>
+    <td>**DELETED**</td>
+</tr>
+<tr>
+    <td><code>modifyworld.sneak</code></td>
+    <td>**DELETED**</td>
+</tr>
+<tr>
+    <td><code>modifyworld.sprint</code></td>
+    <td>**DELETED**</td>
+</tr>
+<tr>
+    <td><code>modifyworld.chat.private</code></td>
+    <td>**DELETED**</td>
+</tr>
+<tr>
+    <td><code>modifyworld.usebeds</code></td>
+    <td>**DELETED**</td>
+</tr>
+<tr>
+    <td><code>modifyworld.bucket.*</code></td>
+    <td>**DELETED**</td>
+</tr>
+<tr>
+    <td><code>modifyworld.digestion</code></td>
+    <td>**DELETED**</td>
+</tr>
+</tbody></table>
